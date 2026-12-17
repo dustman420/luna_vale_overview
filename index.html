@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luna Vale overview</title>
+<meta name="claude:search" content="An overview of Luna Vale, a first-person mage RPG in development in s&box. It covers spell combat, the Spark enemies, the character card with its twelve stats and five schools, rolled gear across eleven rarities, and the in-game book. A dark, moonlit showcase page with in-game screenshots, like a devlog or game press kit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c0a14;--deep:#14101f;--ink:#ece6f5;--dim:#b4aac6;--cream:#e8d6b0;--violet:#9d5cff;--lilac:#c9a6ff;--line:#2b2340}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Roboto,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;color:var(--cream);margin:0}
+h1{font-size:clamp(52px,9vw,104px)}
+h2{font-size:clamp(34px,4.6vw,50px);margin-bottom:14px}
+h3{font-size:26px;margin:0 0 6px}
+p{margin:0 0 14px;max-width:68ch}
+a{color:var(--lilac)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.alt{background:var(--deep)}
+
+/* hero */
+.hero{position:relative;min-height:min(88vh,820px);display:grid;align-items:end;background:#0c0a14 url(cataclysm.jpg) center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,10,20,.15) 30%,rgba(12,10,20,.96) 92%)}
+.hero .wrap{position:relative;width:100%}
+.hero p{font-size:clamp(17px,1.8vw,21px);color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tags span{border:1px solid var(--cream);color:var(--cream);border-radius:999px;padding:5px 14px;font-size:14px}
+
+nav{position:sticky;top:0;z-index:5;background:rgba(12,10,20,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px)}
+nav a{flex:none;color:var(--cream);text-decoration:none;padding:8px 14px;border-radius:999px;font-size:15px}
+nav a:hover,nav a:focus-visible{background:#2a2140;outline:none}
+
+/* layout */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:start}
+.split.flip{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.split.flip > :first-child{order:2}
+@media(max-width:860px){.split,.split.flip{grid-template-columns:minmax(0,1fr)}.split.flip > :first-child{order:0}}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.shots.one{grid-template-columns:minmax(0,1fr)}
+@media(max-width:560px){.shots{grid-template-columns:minmax(0,1fr)}}
+figure{margin:0}
+figure button{all:unset;cursor:zoom-in;display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+figure button:focus-visible{outline:2px solid var(--lilac);outline-offset:3px}
+figcaption{color:var(--dim);font-size:14px;margin-top:8px}
+
+ul.facts{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:10px}
+ul.facts li{padding-left:18px;position:relative;max-width:66ch}
+ul.facts li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--violet)}
+b{color:var(--cream);font-weight:500}
+
+/* figures */
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:26px 0 6px}
+@media(max-width:700px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nums div{border-top:1px solid var(--line);padding-top:10px}
+.nums strong{display:block;font:400 46px/1 "Instrument Serif",Georgia,serif;color:var(--lilac)}
+.nums span{color:var(--dim);font-size:14px}
+
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stats div{background:#1b1528;border-radius:10px;padding:12px 14px}
+.stats h4{margin:0 0 4px;font:500 14px/1.3 Roboto,sans-serif;color:var(--dim)}
+.stats p{margin:0;font-size:15px}
+
+.schools{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:18px 0}
+@media(max-width:860px){.schools{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.schools div{border-left:3px solid var(--c);padding:4px 0 4px 12px}
+.schools h4{margin:0;font:400 24px/1.1 "Instrument Serif",Georgia,serif;color:var(--c)}
+.schools p{margin:2px 0 0;font-size:14px;color:var(--dim)}
+
+.rar{display:flex;flex-direction:column;gap:6px;margin:18px 0 8px}
+.rar div{display:grid;grid-template-columns:7.5em minmax(0,1fr);align-items:center;gap:10px;font-size:14px}
+.rar i{display:block;height:14px;border-radius:4px;background:var(--c)}
+.rar span{color:var(--c)}
+
+.status{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+@media(max-width:700px){.status{grid-template-columns:minmax(0,1fr)}}
+.status h3{font-size:28px}
+
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+dialog::backdrop{background:rgba(5,4,10,.88)}
+dialog img{max-height:90vh;width:auto;border-radius:8px;cursor:zoom-out}
+footer{color:var(--dim);font-size:14px}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <h1>Luna Vale</h1>
+    <p>A first-person mage RPG built in s&amp;box. Build a character card, roll gear, and fight with spells whose every number comes from your stats.</p>
+    <div class="tags"><span>First-person</span><span>Spell combat</span><span>Rolled gear</span><span>Work in progress</span></div>
+  </div>
+</header>
+
+<nav aria-label="Sections"><div class="wrap">
+  <a href="#combat">Combat</a><a href="#card">Character card</a><a href="#gear">Gear</a><a href="#book">The book</a><a href="#status">Where it stands</a>
+</div></nav>
+
+<section class="band" id="combat">
+  <div class="wrap split">
+    <div>
+      <h2>Spells first, everything else second</h2>
+      <p>You play a mage in first person. Pick a spell with 1–5 and fire with the mouse. Each spell has a mana cost, a cooldown and a cast time, and all of them come from your card.</p>
+      <ul class="facts">
+        <li><b>Mana Bolt</b> is a fast homing projectile. It bends lightly toward targets inside a narrow cone and knocks them back on hit.</li>
+        <li><b>Mana Cataclysm</b> is a legendary curse. After a charge, a ring bursts at the aim point. Everything inside takes HP damage and loses mana every second for the spell's duration.</li>
+        <li><b>Damage numbers</b> float off each target, coloured by what was lost: HP or mana.</li>
+        <li><b>Sparks</b> are the first enemies. They roll in with a rarity and their own stats, spot you, close in, keep their distance and cast Mana Bolt back. Their glowing cores light the ground.</li>
+        <li><b>Name plates</b> float over each foe in its rarity colour, with HP and mana bars that ease smoothly to new values.</li>
+        <li><b>Death</b> ragdolls your body and offers a Respawn button. Fallen Sparks come back after a few seconds.</li>
+      </ul>
+      <p>Moving while you charge a spell slows you to a third. Running, crouching, jumping and air control each scale with your stats.</p>
+    </div>
+    <div class="shots one">
+      <figure><button type="button" data-full="bolt.jpg" aria-label="Enlarge: Mana Bolt in flight"><img src="bolt.jpg" alt="A glowing violet Mana Bolt flying toward three Spark enemies with name plates" loading="lazy"></button><figcaption>A Mana Bolt on its way to an Epic Rushing Spark.</figcaption></figure>
+      <figure><button type="button" data-full="ticks.jpg" aria-label="Enlarge: Cataclysm damage ticks"><img src="ticks.jpg" alt="A violet particle ring on the ground with damage numbers over three Sparks" loading="lazy"></button><figcaption>One Cataclysm catches all three Sparks. HP and mana-drain numbers tick off each target, and one Spark bursts.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="card">
+  <div class="wrap">
+    <h2>One card holds the whole character</h2>
+    <p>Each character is a card with a portrait, a school and twelve stats. Your stats feed 33 derived attributes. The book shows the formula behind each one in plain words, so you can always see why a number is what it is.</p>
+    <div class="nums">
+      <div><strong>12</strong><span>stats in four groups</span></div>
+      <div><strong>33</strong><span>derived attributes</span></div>
+      <div><strong>5</strong><span>schools of magic</span></div>
+      <div><strong>200</strong><span>stat ceiling, with base stats capped at 100</span></div>
+    </div>
+    <div class="stats">
+      <div><h4>Combat</h4><p>Defense, Force, Speed</p></div>
+      <div><h4>Resource</h4><p>Reserve, Recovery, Efficiency</p></div>
+      <div><h4>Skill</h4><p>Potency, Weaving, Clarity</p></div>
+      <div><h4>Archetype</h4><p>Resonance, Volatility, Knowledge</p></div>
+    </div>
+    <div class="schools">
+      <div style="--c:#e07a3d"><h4>Fire</h4><p>Spend the heat. Keep the mark. Force and Volatility.</p></div>
+      <div style="--c:#8fd0de"><h4>Water</h4><p>The blow lands somewhere else. Reserve and Recovery.</p></div>
+      <div style="--c:#cfe6c4"><h4>Air</h4><p>Already somewhere else. Speed and Efficiency.</p></div>
+      <div style="--c:#7fbf6a"><h4>Nature</h4><p>The ground takes your side. Weaving and Potency.</p></div>
+      <div style="--c:#b98cff"><h4>Arcane</h4><p>The pattern, then the break. Knowledge and Clarity.</p></div>
+    </div>
+    <div class="split">
+      <div>
+        <ul class="facts">
+          <li><b>Resonance</b> amplifies your school's spells. Every card starts with 15, and it raises the school's two aligned stats in a straight line: +15 at the start, +50 at 100 Resonance.</li>
+          <li><b>Mastery:</b> a card with 100 base Resonance also gets +5 on every other stat, and its card wears the night sky.</li>
+          <li><b>Attributes</b> include Base Damage, Hexcraft (curse damage), Pierce, Push, HP, Damage Reduction, Evasion, Mana and Mana Regen, Cooldown Reduction, Spell Size, Projectile Speed, Jump Height, Sanity and Spell Index.</li>
+          <li>Gear bonuses show in brackets beside each value, e.g. <b>7,632 (+600)</b>.</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <figure><button type="button" data-full="stats.jpg" aria-label="Enlarge: stat chart"><img src="stats.jpg" alt="A twelve-point radar chart and a stat table with base, bonus and total columns" loading="lazy"></button><figcaption>The card: headline numbers, a stat radar, and base + bonus = total.</figcaption></figure>
+        <figure><button type="button" data-full="attributes.jpg" aria-label="Enlarge: attributes tab"><img src="attributes.jpg" alt="The Attributes tab listing Base Damage, Hexcraft, Pierce and more, each with its formula" loading="lazy"></button><figcaption>Attributes, each with its formula and its gear bonus.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="gear">
+  <div class="wrap split flip">
+    <div>
+      <h2>Ten slots, eleven rarities, every piece rolled</h2>
+      <p>The slots are head, body, hands, feet, weapon, necklace, ring, bracelet, gem and artifact. Each has its own item types, from Knight's Helmets to Fuzzy Slippers to Cursed Dolls. Every type leans toward one stat.</p>
+      <ul class="facts">
+        <li><b>Stat rolls:</b> a piece always carries its type's stat, plus more rolls as rarity rises.</li>
+        <li><b>Stars:</b> each star adds 20% to a stat and compounds. Lunar pieces always have at least two.</li>
+        <li><b>Attribute rolls:</b> a piece picks a few attributes and spreads boosts across them at random, so some pieces spike. The type steers the picks: knight's gear leans toward HP, rubies toward Base Damage and Pierce.</li>
+        <li><b>Names</b> are built from the rolls, like <i>Overwhelming Enchanted Sword of Oblivion</i>.</li>
+        <li><b>Uniques</b> are hand-made pieces, like Hakurouken 白楼剣.</li>
+      </ul>
+      <div class="rar" aria-label="Rarities, weakest to strongest">
+        <div style="--c:#f4f1ea"><span>Base</span><i style="width:4%"></i></div>
+        <div style="--c:#c48962"><span>Common</span><i style="width:17%"></i></div>
+        <div style="--c:#6fbf78"><span>Uncommon</span><i style="width:25%"></i></div>
+        <div style="--c:#5b8ff0"><span>Rare</span><i style="width:33%"></i></div>
+        <div style="--c:#a56fe0"><span>Epic</span><i style="width:42%"></i></div>
+        <div style="--c:#e2b340"><span>Legendary</span><i style="width:50%"></i></div>
+        <div style="--c:#f4f4f4"><span>Ancient</span><i style="width:58%"></i></div>
+        <div style="--c:#e05555"><span>Mythic</span><i style="width:67%"></i></div>
+        <div style="--c:#c49aee"><span>Archivum</span><i style="width:75%"></i></div>
+        <div style="--c:#f4f4f4"><span>Lunar</span><i style="width:92%;background:linear-gradient(90deg,#9d5cff,#e85ca8)"></i></div>
+        <div style="--c:#e8d7b0"><span>Unique</span><i style="width:100%"></i></div>
+      </div>
+      <p style="color:var(--dim);font-size:14px">Bar lengths show the most stat rolls each rarity can have. Base has none and Lunar has 10–12. Uniques are set by hand.</p>
+    </div>
+    <div class="shots one">
+      <figure><button type="button" data-full="gear.jpg" aria-label="Enlarge: gear board"><img src="gear.jpg" alt="The gear board with armour and jewellery slots, each holding a rarity-coloured item" loading="lazy"></button><figcaption>The gear board. The outline colour shows rarity, and the number shows the piece's power.</figcaption></figure>
+      <figure><button type="button" data-full="item.jpg" aria-label="Enlarge: item detail"><img src="item.jpg" alt="Detail of the unique body piece Hakurouken with its stat and attribute rolls" loading="lazy"></button><figcaption>A piece up close: stat rolls with stars, then attribute rolls with their boosts.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="book">
+  <div class="wrap split">
+    <div>
+      <h2>The book is the menu, and it pauses the world</h2>
+      <p>Tab opens a star-filled book over the game, and time stops while it's open. In the book you can:</p>
+      <ul class="facts">
+        <li>Make and delete character cards (strongest listed first), and pick portraits.</li>
+        <li>Equip, roll and discard gear.</li>
+        <li>Read every stat, attribute and spell number.</li>
+        <li>Browse the Info chapters (Stats, Schools, Spells, Gear and Names). They explain the rules in the same words the game uses.</li>
+      </ul>
+      <p>The rules text is data, not code. When a number changes, the book changes with it.</p>
+    </div>
+    <div class="shots">
+      <figure><button type="button" data-full="schools.jpg" aria-label="Enlarge: schools chapter"><img src="schools.jpg" alt="The Schools chapter showing Fire and Water with creeds, alignments and starter spells" loading="lazy"></button><figcaption>Schools: creed, alignment, starter spells and mastery.</figcaption></figure>
+      <figure><button type="button" data-full="rules.jpg" aria-label="Enlarge: gear chapter"><img src="rules.jpg" alt="The Gear chapter explaining rolls, stars, attributes and naming" loading="lazy"></button><figcaption>Gear: the full roll rules in plain text.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="status">
+  <div class="wrap">
+    <h2>Where it stands</h2>
+    <div class="status">
+      <div>
+        <h3>Working now</h3>
+        <ul class="facts">
+          <li>First-person movement: run, crouch, jump and air control, all scaled by stats.</li>
+          <li>Two Arcane spells, Mana Bolt and Mana Cataclysm, with homing, area damage, damage over time and mana drain.</li>
+          <li>Spark enemies with rarity rolls, simple AI, glowing cores and respawns.</li>
+          <li>Damage numbers, foe name plates, the HUD, death and respawn.</li>
+          <li>Character cards, 12 stats, 33 attributes, 5 schools, alignment and mastery.</li>
+          <li>Gear in 10 slots and 11 rarities, with stats, stars, attribute rolls, generated names and uniques.</li>
+          <li>The book menu and Info pages, with a pause.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Still to come</h3>
+        <ul class="facts">
+          <li>Spells for the other schools. Rune Seal and Mind Echo are in the spell bar but greyed out.</li>
+          <li>A real world. Fights happen on a flat test field with placeholder blocks.</li>
+          <li>More enemy types beyond the Spark.</li>
+          <li>Loot drops. Drop rates by rarity are already in the data, from Common down to 3-in-1,000 Lunar.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="band alt"><div class="wrap">
+  <p>Built in s&amp;box. Screenshots are from the current in-editor build, taken December 2026.</p>
+</div></footer>
+
+<dialog id="view"><img id="viewimg" alt=""></dialog>
+
+<script>
+{
+  const dlg = document.getElementById('view');
+  const img = document.getElementById('viewimg');
+  document.querySelectorAll('figure button').forEach(b => b.addEventListener('click', () => {
+    img.src = b.dataset.full;
+    img.alt = b.querySelector('img').alt;
+    dlg.showModal();
+  }));
+  dlg.addEventListener('click', () => dlg.close());
+}
+</script>
+</body>
+</html>
