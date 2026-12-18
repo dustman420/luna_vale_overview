@@ -1,0 +1,142 @@
+{
+  "Fire": {
+    "accent": "#e07a3d",
+    "creed": "Spend the heat. Keep the mark.",
+    "about": "Heat as a weapon. It is spent, and it leaves a mark.",
+    "mastery": "A Fire master spends heat and keeps the mark. Their Fire spells hit harder, and the burn, the ash, and the rise all grow more potent.",
+    "align": [
+      "force",
+      "volatility"
+    ],
+    "spells": [
+      [
+        "Ember Lash",
+        "A whip of flame that scorches one foe.",
+        "The lash cracks. One foe takes the burn."
+      ],
+      [
+        "Cinder Veil",
+        "Drifting ash that hides you from sight.",
+        "Ash lifts and you are gone from sight."
+      ],
+      [
+        "Phoenix Surge",
+        "Rise from a fall with a burst of heat.",
+        "Heat slams back into you. You are standing."
+      ]
+    ]
+  },
+  "Water": {
+    "accent": "#8fd0de",
+    "creed": "The blow lands somewhere else.",
+    "about": "The blow is moved. So is the caster, and so is the wound.",
+    "mastery": "A Water master puts the blow somewhere else. Their Water spells hit harder, and the ward, the mist, and the rain all grow more potent.",
+    "align": [
+      "reserve",
+      "recovery"
+    ],
+    "spells": [
+      [
+        "Tidal Ward",
+        "A wave of water that turns blows aside.",
+        "The wave takes the blow. You do not."
+      ],
+      [
+        "Mist Step",
+        "Vanish in fog and appear nearby.",
+        "Fog closes. You are a few steps from where you were."
+      ],
+      [
+        "Healing Rain",
+        "A soft rain that mends wounds.",
+        "Rain finds the wound and closes it."
+      ]
+    ]
+  },
+  "Air": {
+    "accent": "#e7e1d6",
+    "creed": "Already somewhere else.",
+    "about": "Speed and distance. The caster is elsewhere.",
+    "mastery": "An Air master is already gone. Their Air spells hit harder, and the gust, the fall, and the message all grow more potent.",
+    "align": [
+      "speed",
+      "efficiency"
+    ],
+    "spells": [
+      [
+        "Gale Push",
+        "A gust that throws enemies back.",
+        "The gust hits. They are farther than they meant to be."
+      ],
+      [
+        "Featherfall",
+        "Drift gently down from any height.",
+        "The fall forgets you. You drift."
+      ],
+      [
+        "Storm Whisper",
+        "Carry a message on the wind.",
+        "The words leave on the wind and arrive whole."
+      ]
+    ]
+  },
+  "Nature": {
+    "accent": "#b7c48a",
+    "creed": "The ground takes your side.",
+    "about": "Living things take a side: vine, growth, beast, and tree.",
+    "mastery": "A Nature master has the ground. Their Nature spells hit harder, and the snare, the bloom, and the speech all grow more potent.",
+    "align": [
+      "weaving",
+      "potency"
+    ],
+    "spells": [
+      [
+        "Thorn Snare",
+        "Vines that hold a foe in place.",
+        "Vines take them at the legs and hold."
+      ],
+      [
+        "Bloom",
+        "Fast growth that heals and feeds.",
+        "Growth surges. Hunger and hurt both ease."
+      ],
+      [
+        "Wild Tongue",
+        "Speak with beasts and trees.",
+        "Beast and tree answer in words you understand."
+      ]
+    ]
+  },
+  "Arcane": {
+    "accent": "#d2c4f0",
+    "creed": "The pattern, then the break.",
+    "about": "Raw magic, a lock, and the thoughts on the surface.",
+    "mastery": "An Arcane master sets the pattern, then breaks it. Their Arcane spells hit harder, and the bolt, the seal, and the echo all grow more potent.",
+    "align": [
+      "knowledge",
+      "clarity"
+    ],
+    "spells": [
+      [
+        "Mana Bolt",
+        "A pure bolt of raw magic.",
+        "Raw magic leaves the hand and hits what you aimed at."
+      ],
+      [
+        "Mana Cataclysm",
+        "A legendary curse that drains an area of life and mana.",
+        "The curse holds the area for its whole duration. Anyone who enters carries it for that full duration, losing life and mana every second. Its strength is Hexcraft."
+      ],
+      [
+        "Rune Seal",
+        "Lock a door or a spell with a glowing rune.",
+        "The rune locks. It stays shut until you open it."
+      ],
+      [
+        "Mind Echo",
+        "Hear the surface thoughts nearby.",
+        "Surface thoughts nearby become audible."
+      ]
+    ]
+  }
+}

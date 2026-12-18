@@ -1,0 +1,55 @@
+[
+  {
+    "id": "mana-bolt",
+    "school": "Arcane",
+    "name": "Mana Bolt",
+    "power": 1,
+    "mana": 25000,
+    "cooldown": 3,
+    "castTime": 0,
+    "push": 1,
+    "fx": {
+      "kind": "bolt",
+      "speed": 2400,
+      "radius": 6,
+      "range": 5000,
+      "homing": 90,
+      "homingCone": 25,
+      "color": "#9d5cff"
+    }
+  },
+  {
+    "id": "mana-cataclysm",
+    "school": "Arcane",
+    "name": "Mana Cataclysm",
+    "rarity": "legendary",
+    "tag": "Mana Curse",
+    "mana": 200000,
+    "cooldown": 6,
+    "castTime": 3,
+    "tick": true,
+    "hits": [
+      {
+        "name": "HP damage",
+        "from": "hexcraft",
+        "power": 1,
+        "by": "none"
+      },
+      {
+        "name": "Mana drain",
+        "from": "hexcraft",
+        "power": 10,
+        "by": "none"
+      }
+    ],
+    "pierce": 2,
+    "duration": 3,
+    "sized": true,
+    "fx": {
+      "kind": "zone",
+      "radius": 110,
+      "range": 2500,
+      "color": "#9d5cff"
+    }
+  }
+]

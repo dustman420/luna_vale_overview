@@ -1,0 +1,113 @@
+{
+  "chapters": [
+    {
+      "id": "stats",
+      "title": "Stats",
+      "lede": "Twelve stats in four categories. A new card starts with 15 Resonance for free, then has 200 points, spent five at a time. Resonance cannot go below 15. Base stops at 100. Bonuses can raise a stat to 200. Saving locks the school and the base. Reset is the only way to change them.",
+      "rules": [
+        "HP starts at 10,000, then adds Defense times 1,000. Mana starts at 100,000, then adds Reserve times 10,000. Mana past twice that max explodes.",
+        "The radar draws base in purple and bonus in violet, out to 200.",
+        "A stat only does what is written here. Gear adds to these numbers. See Gear."
+      ],
+      "categories": [
+        {
+          "name": "Combat",
+          "text": "How a spell is thrown, how hard it lands, and whether the Kin is still standing.",
+          "stats": [
+            {
+              "key": "defense",
+              "name": "Defense",
+              "text": "The body of the card. Base HP starts at 10,000, then adds Defense times 1,000. It reduces incoming damage and strengthens shields and wards.",
+              "affects": "Force is what pushes through this reduction. A high Defense Kin lasts. A high Force Kin is who gets through them."
+            },
+            {
+              "key": "force",
+              "name": "Force",
+              "text": "Physical power, and how hard a spell hits.",
+              "affects": "It counters Defense: damage reduction and shields give way to Force. When a volatile spell succeeds, Volatility multiplies this hit. A tenth of Base Damage also feeds Hexcraft, so Force adds a little to curses."
+            },
+            {
+              "key": "speed",
+              "name": "Speed",
+              "text": "How fast they run, how high they jump, how sharply they can steer in the air, the chance a blow misses, how quickly a spell is cast, and a little off every cooldown.",
+              "affects": "Efficiency stacks with Speed to shorten casting time. Clarity's accuracy is what lands a spell on a fast target."
+            }
+          ]
+        },
+        {
+          "name": "Resource",
+          "text": "How much magic they can hold, how fast it returns, and how little a spell costs.",
+          "stats": [
+            {
+              "key": "reserve",
+              "name": "Reserve",
+              "text": "The mana a Kin can hold. Base mana starts at 100,000, then adds Reserve times 10,000. Crossing twice that max explodes.",
+              "affects": "Recovery refills up to this max and no further. Efficiency spends the pool more slowly. It does not make the pool larger."
+            },
+            {
+              "key": "recovery",
+              "name": "Recovery",
+              "text": "Every second, restores 1,000 plus (1 + Recovery ÷ 25)% of base mana, so a bigger pool refills faster in absolute terms. The pool never fills past base mana. It also shortens spell cooldowns.",
+              "affects": "A deep Reserve with poor Recovery is a large pool that stays empty. A small Reserve with high Recovery refills fast."
+            },
+            {
+              "key": "efficiency",
+              "name": "Efficiency",
+              "text": "Lowers the mana cost of spells. With Speed, it shortens casting time. It counters mana curses.",
+              "affects": "Mana curses would otherwise raise costs or drain the pool. Efficiency does not restore mana. Recovery does that."
+            }
+          ]
+        },
+        {
+          "name": "Skill",
+          "text": "What a spell does after it is cast: how strong the effect is, how many can run, and whether it lands true.",
+          "stats": [
+            {
+              "key": "potency",
+              "name": "Potency",
+              "text": "The strength of effects over time, status effects, heals, buffs, and curses. Hexcraft, the damage of curses and status effects, is (1,000 + Potency × 25 + Base Damage ÷ 10) × Ritual Strength.",
+              "affects": "Resonance adds to elemental potency. A volatile spell that lands multiplies Potency as well as Force. Weaving decides how many of those effects can be active together."
+            },
+            {
+              "key": "weaving",
+              "name": "Weaving",
+              "text": "How big a spell is, how many spells can be active at once, how many summons can be out, and how long effects last.",
+              "affects": "Knowledge is the size of the spellbook. Weaving is how many of those spells can be running, and Spell Size is 1 + Weaving ÷ 50, which multiplies how big a spell is. Longevity is (Weaving ÷ 100 + 1) + Ritual Strength ÷ 4, and that multiplies how long a curse or buff lasts, so Potency stretches it too."
+            },
+            {
+              "key": "clarity",
+              "name": "Clarity",
+              "text": "Status resistance, casting under pressure, accuracy, and how fast spells fly. It counters mind control and shortens curses.",
+              "affects": "Accuracy counters Speed's evasion. Volatility does the opposite of Clarity: control and curses land more easily, so the two stats fight."
+            }
+          ]
+        },
+        {
+          "name": "Archetype",
+          "text": "How the Kin is shaped by their school, their risk, and what they can learn.",
+          "stats": [
+            {
+              "key": "resonance",
+              "name": "Resonance",
+              "text": "The school's own element. It amplifies that element's spell damage and potency. It also raises the school's two alignment stats: +15 at the starting 15 Resonance, rising evenly with Resonance to +50 at 100 and about +91 at 200. Gear that adds Resonance counts. At 100 base Resonance the Kin is a master, and every other stat gains +5.",
+              "affects": "It uses the school icon. It does not strengthen another school's alignment stats, and it does not raise Force on its own."
+            },
+            {
+              "key": "volatility",
+              "name": "Volatility",
+              "danger": true,
+              "text": "Danger. A spell can backfire onto the caster. When it does not, Force and Potency are multiplied. The Kin is easy to control and easy to curse.",
+              "affects": "This works against Clarity. It does not replace Force or Potency. It gambles them."
+            },
+            {
+              "key": "knowledge",
+              "name": "Knowledge",
+              "text": "How many spells the mage can hold, and how fast they learn a new one. It raises the stat-gain multiplier when they level later.",
+              "affects": "A new spell still needs a free Weaving slot to stay active. Knowledge does not raise how many effects can run at once."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

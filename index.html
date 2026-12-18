@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Luna Vale overview</title>
-<meta name="claude:search" content="An overview of Luna Vale, a first-person mage RPG in development in s&box. It covers spell combat, the Spark enemies, the character card with its twelve stats and five schools, rolled gear across eleven rarities, and the in-game book. A dark, moonlit showcase page with in-game screenshots, like a devlog or game press kit.">
+<meta name="claude:search" content="An overview of Luna Vale, a first-person mage RPG in development in s&box. It covers spell combat, the Spark enemies, the character card with its twelve stats and five schools, rolled gear across eleven rarities, and the in-game book, with a playtest video and a link to a playable web demo of the character book. A dark, moonlit showcase page with in-game screenshots, like a devlog or game press kit.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
@@ -83,6 +83,11 @@ b{color:var(--cream);font-weight:500}
 @media(max-width:700px){.status{grid-template-columns:minmax(0,1fr)}}
 .status h3{font-size:28px}
 
+video{display:block;width:100%;max-width:1100px;aspect-ratio:16/9;margin-top:18px;border-radius:10px;border:1px solid var(--line);background:#000}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.cta{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;background:var(--cream);color:#14101f;text-decoration:none;font-weight:500}
+.cta.ghost{background:transparent;color:var(--cream);border:1px solid var(--cream)}
+.cta:hover{filter:brightness(1.08)}.cta:focus-visible{outline:2px solid var(--lilac);outline-offset:3px}
 dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
 dialog::backdrop{background:rgba(5,4,10,.88)}
 dialog img{max-height:90vh;width:auto;border-radius:8px;cursor:zoom-out}
@@ -96,12 +101,21 @@ footer{color:var(--dim);font-size:14px}
     <h1>Luna Vale</h1>
     <p>A first-person mage RPG built in s&amp;box. Build a character card, roll gear, and fight with spells whose every number comes from your stats.</p>
     <div class="tags"><span>First-person</span><span>Spell combat</span><span>Rolled gear</span><span>Work in progress</span></div>
+    <div class="ctas"><a class="cta" href="#playtest">Watch the playtest</a><a class="cta ghost" href="demo/">Try the book demo</a></div>
   </div>
 </header>
 
 <nav aria-label="Sections"><div class="wrap">
-  <a href="#combat">Combat</a><a href="#card">Character card</a><a href="#gear">Gear</a><a href="#book">The book</a><a href="#status">Where it stands</a>
+  <a href="#playtest">Playtest</a><a href="#combat">Combat</a><a href="#card">Character card</a><a href="#gear">Gear</a><a href="#book">The book</a><a href="#demo">Book demo</a><a href="#status">Where it stands</a>
 </div></nav>
+
+<section class="band alt" id="playtest">
+  <div class="wrap">
+    <h2>Watch the playtest</h2>
+    <p>Three and a half minutes in the s&amp;box editor: browsing the book, checking a card and its gear, then fighting Sparks with Mana Bolt and Mana Cataclysm.</p>
+    <video controls preload="metadata" playsinline poster="poster.jpg" src="playtest-web.mp4">Your browser can't play this video. <a href="playtest-web.mp4">Download it</a> instead.</video>
+  </div>
+</section>
 
 <section class="band" id="combat">
   <div class="wrap split">
@@ -219,7 +233,26 @@ footer{color:var(--dim);font-size:14px}
   </div>
 </section>
 
-<section class="band" id="status">
+<section class="band" id="demo">
+  <div class="wrap split flip">
+    <div>
+      <h2>Try the book in your browser</h2>
+      <p>The book from the game, rebuilt as a web page. It runs on the same rules and data files as the game. Make a card, spend your 200 points, pick a school, then roll gear and watch every attribute and spell number update.</p>
+      <ul class="facts">
+        <li>Starts with three example cards: Asuka, Konpaku and Juno.</li>
+        <li>Roll random pieces, or roll a Lunar to see the top rarity.</li>
+        <li>Pick a portrait or upload your own.</li>
+        <li>Cards you make stay in your browser. Nothing is sent anywhere.</li>
+      </ul>
+      <p><a class="cta" href="demo/">Open the book demo</a></p>
+    </div>
+    <div class="shots one">
+      <figure><button type="button" data-full="demo-gear.jpg" aria-label="Enlarge: the book demo's gear board"><img src="demo-gear.jpg" alt="The web demo's gear board for Asuka, with rarity-framed slots and Hakurouken in the body slot" loading="lazy"></button><figcaption>The web demo's gear board. Asuka is wearing Hakurouken and two 3-star Lunars.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="status">
   <div class="wrap">
     <h2>Where it stands</h2>
     <div class="status">
@@ -248,7 +281,7 @@ footer{color:var(--dim);font-size:14px}
   </div>
 </section>
 
-<footer class="band alt"><div class="wrap">
+<footer class="band"><div class="wrap">
   <p>Built in s&amp;box. Screenshots are from the current in-editor build, taken December 2026.</p>
 </div></footer>
 

@@ -1,0 +1,1134 @@
+{
+  "slots": [
+    {
+      "id": "head",
+      "name": "Head",
+      "group": "armor",
+      "empty": "nothing on the head",
+      "types": [
+        {
+          "id": "knights-helmet",
+          "name": "Knight's Helmet",
+          "stat": "defense",
+          "look": "a knight's helmet"
+        },
+        {
+          "id": "witch-hat",
+          "name": "Witch Hat",
+          "stat": "potency",
+          "look": "a witch hat"
+        },
+        {
+          "id": "hood",
+          "name": "Hood",
+          "stat": "reserve",
+          "look": "a hood"
+        },
+        {
+          "id": "lenses",
+          "name": "Lenses",
+          "stat": "clarity",
+          "look": "lenses over the eyes"
+        },
+        {
+          "id": "circlet",
+          "name": "Circlet",
+          "stat": "weaving",
+          "look": "a circlet"
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "name": "Body",
+      "group": "armor",
+      "empty": "nothing covering the torso or legs",
+      "types": [
+        {
+          "id": "knights-armor",
+          "name": "Knight's Armor",
+          "stat": "defense",
+          "look": "knight's armor over the torso and legs"
+        },
+        {
+          "id": "witch-dress",
+          "name": "Witch Dress",
+          "stat": "potency",
+          "look": "a witch dress over the torso and legs"
+        },
+        {
+          "id": "mage-robes",
+          "name": "Mage Robes",
+          "stat": "reserve",
+          "look": "mage robes over the torso and legs"
+        },
+        {
+          "id": "maid-uniform",
+          "name": "Maid Uniform",
+          "stat": "clarity",
+          "look": "a maid uniform over the torso and legs"
+        },
+        {
+          "id": "gothic-dress",
+          "name": "Gothic Dress",
+          "stat": "weaving",
+          "look": "a gothic dress over the torso and legs"
+        },
+        {
+          "id": "royal-dress",
+          "name": "Royal Dress",
+          "stat": "resonance",
+          "look": "a royal dress over the torso and legs"
+        },
+        {
+          "id": "tank-top",
+          "name": "Tank Top",
+          "stat": "speed",
+          "look": "a tank top, legs uncovered"
+        },
+        {
+          "id": "school-uniform",
+          "name": "School Uniform",
+          "stat": "knowledge",
+          "look": "a school uniform over the torso and legs"
+        }
+      ]
+    },
+    {
+      "id": "hands",
+      "name": "Hands",
+      "group": "armor",
+      "empty": "bare hands",
+      "types": [
+        {
+          "id": "knights-gauntlets",
+          "name": "Knight's Gauntlets",
+          "stat": "defense",
+          "look": "knight's gauntlets"
+        },
+        {
+          "id": "witch-gloves",
+          "name": "Witch Gloves",
+          "stat": "potency",
+          "look": "witch gloves"
+        },
+        {
+          "id": "mage-gloves",
+          "name": "Mage Gloves",
+          "stat": "reserve",
+          "look": "mage gloves"
+        },
+        {
+          "id": "maid-gloves",
+          "name": "Maid Gloves",
+          "stat": "clarity",
+          "look": "maid gloves"
+        },
+        {
+          "id": "gothic-gloves",
+          "name": "Gothic Gloves",
+          "stat": "weaving",
+          "look": "gothic gloves"
+        },
+        {
+          "id": "leather-gloves",
+          "name": "Leather Gloves",
+          "stat": "speed",
+          "look": "leather gloves"
+        },
+        {
+          "id": "bracers",
+          "name": "Bracers",
+          "stat": "force",
+          "look": "bracers"
+        }
+      ]
+    },
+    {
+      "id": "feet",
+      "name": "Feet",
+      "group": "armor",
+      "empty": "bare feet",
+      "types": [
+        {
+          "id": "knights-sabatons",
+          "name": "Knight's Sabatons",
+          "stat": "defense",
+          "look": "knight's sabatons"
+        },
+        {
+          "id": "witch-boots",
+          "name": "Witch Boots",
+          "stat": "potency",
+          "look": "witch boots"
+        },
+        {
+          "id": "sandals",
+          "name": "Sandals",
+          "stat": "reserve",
+          "look": "sandals"
+        },
+        {
+          "id": "royal-heels",
+          "name": "Royal Heels",
+          "stat": "resonance",
+          "look": "royal heels"
+        },
+        {
+          "id": "leather-shoes",
+          "name": "Leather Shoes",
+          "stat": "speed",
+          "look": "leather shoes"
+        },
+        {
+          "id": "fuzzy-slippers",
+          "name": "Fuzzy Slippers",
+          "stat": "recovery",
+          "look": "fuzzy slippers"
+        }
+      ]
+    },
+    {
+      "id": "weapon",
+      "name": "Weapon",
+      "group": "weapon",
+      "empty": "no weapon",
+      "types": [
+        {
+          "id": "enchanted-sword",
+          "name": "Enchanted Sword",
+          "stat": "force",
+          "look": "an enchanted sword"
+        },
+        {
+          "id": "dragon-claws",
+          "name": "Dragon Claws",
+          "stat": "force",
+          "look": "dragon claws"
+        },
+        {
+          "id": "grimoire",
+          "name": "Grimoire",
+          "stat": "potency",
+          "look": "a grimoire"
+        },
+        {
+          "id": "staff",
+          "name": "Staff",
+          "stat": "reserve",
+          "look": "a staff"
+        },
+        {
+          "id": "wand",
+          "name": "Wand",
+          "stat": "recovery",
+          "look": "a wand"
+        },
+        {
+          "id": "channeling-orb",
+          "name": "Channeling Orb",
+          "stat": "weaving",
+          "look": "a channeling orb"
+        },
+        {
+          "id": "elemental-orb",
+          "name": "Elemental Orb",
+          "stat": "resonance",
+          "look": "an elemental orb"
+        },
+        {
+          "id": "spellbook",
+          "name": "Spellbook",
+          "stat": "knowledge",
+          "look": "a spellbook"
+        },
+        {
+          "id": "cursed-dagger",
+          "name": "Cursed Dagger",
+          "stat": "volatility",
+          "look": "a cursed dagger"
+        }
+      ]
+    },
+    {
+      "id": "necklace",
+      "name": "Necklace",
+      "group": "jewelry",
+      "empty": "no necklace",
+      "types": [
+        {
+          "id": "emerald-amulet",
+          "name": "Emerald Amulet",
+          "stat": "defense",
+          "look": "an emerald amulet"
+        },
+        {
+          "id": "ruby-amulet",
+          "name": "Ruby Amulet",
+          "stat": "force",
+          "look": "a ruby amulet"
+        },
+        {
+          "id": "silver-necklace",
+          "name": "Silver Necklace",
+          "stat": "speed",
+          "look": "a silver necklace"
+        },
+        {
+          "id": "amethyst-amulet",
+          "name": "Amethyst Amulet",
+          "stat": "reserve",
+          "look": "an amethyst amulet"
+        },
+        {
+          "id": "sapphire-amulet",
+          "name": "Sapphire Amulet",
+          "stat": "recovery",
+          "look": "a sapphire amulet"
+        },
+        {
+          "id": "mana-crystal-necklace",
+          "name": "Mana Crystal Necklace",
+          "stat": "efficiency",
+          "look": "a mana crystal necklace"
+        },
+        {
+          "id": "skull-necklace",
+          "name": "Skull Necklace",
+          "stat": "potency",
+          "look": "a skull necklace"
+        },
+        {
+          "id": "talisman",
+          "name": "Talisman",
+          "stat": "clarity",
+          "look": "a talisman"
+        },
+        {
+          "id": "royal-diamond-amulet",
+          "name": "Royal Diamond Amulet",
+          "stat": "resonance",
+          "look": "a royal diamond amulet"
+        },
+        {
+          "id": "cursed-blood-amulet",
+          "name": "Cursed Blood Amulet",
+          "stat": "volatility",
+          "look": "a cursed blood amulet"
+        }
+      ]
+    },
+    {
+      "id": "ring",
+      "name": "Ring",
+      "group": "jewelry",
+      "empty": "no ring",
+      "types": [
+        {
+          "id": "emerald-ring",
+          "name": "Emerald Ring",
+          "stat": "defense",
+          "look": "an emerald ring"
+        },
+        {
+          "id": "ruby-ring",
+          "name": "Ruby Ring",
+          "stat": "force",
+          "look": "a ruby ring"
+        },
+        {
+          "id": "silver-band",
+          "name": "Silver Band",
+          "stat": "speed",
+          "look": "a silver band"
+        },
+        {
+          "id": "amethyst-ring",
+          "name": "Amethyst Ring",
+          "stat": "reserve",
+          "look": "an amethyst ring"
+        },
+        {
+          "id": "sapphire-ring",
+          "name": "Sapphire Ring",
+          "stat": "recovery",
+          "look": "a sapphire ring"
+        },
+        {
+          "id": "mana-crystal-band",
+          "name": "Mana Crystal Band",
+          "stat": "efficiency",
+          "look": "a mana crystal band"
+        },
+        {
+          "id": "bone-ring",
+          "name": "Bone Ring",
+          "stat": "potency",
+          "look": "a bone ring"
+        },
+        {
+          "id": "golden-band",
+          "name": "Golden Band",
+          "stat": "clarity",
+          "look": "a golden band"
+        }
+      ]
+    },
+    {
+      "id": "bracelet",
+      "name": "Bracelet",
+      "group": "jewelry",
+      "empty": "no bracelet",
+      "types": [
+        {
+          "id": "spiked-bracelet",
+          "name": "Spiked Bracelet",
+          "stat": "force",
+          "look": "a spiked bracelet"
+        },
+        {
+          "id": "warding-rune-tattoo",
+          "name": "Warding Rune Tattoo",
+          "stat": "defense",
+          "look": "a warding rune tattoo on the wrist"
+        },
+        {
+          "id": "silver-bracelet",
+          "name": "Silver Bracelet",
+          "stat": "speed",
+          "look": "a silver bracelet"
+        },
+        {
+          "id": "amethyst-bracelet",
+          "name": "Amethyst Bracelet",
+          "stat": "reserve",
+          "look": "an amethyst bracelet"
+        },
+        {
+          "id": "sapphire-bracelet",
+          "name": "Sapphire Bracelet",
+          "stat": "recovery",
+          "look": "a sapphire bracelet"
+        },
+        {
+          "id": "witchs-armband",
+          "name": "Witch's Armband",
+          "stat": "potency",
+          "look": "a witch's armband"
+        },
+        {
+          "id": "arcane-stopwatch",
+          "name": "Arcane Stopwatch",
+          "stat": "weaving",
+          "look": "an arcane stopwatch"
+        },
+        {
+          "id": "golden-stopwatch",
+          "name": "Golden Stopwatch",
+          "stat": "clarity",
+          "look": "a golden stopwatch"
+        }
+      ]
+    },
+    {
+      "id": "gem",
+      "name": "Gem",
+      "group": "jewelry",
+      "start": 10,
+      "empty": "no gem",
+      "types": [
+        {
+          "id": "emerald-gemstone",
+          "name": "Emerald Gemstone",
+          "stat": "defense",
+          "look": "an emerald gemstone"
+        },
+        {
+          "id": "ruby-gemstone",
+          "name": "Ruby Gemstone",
+          "stat": "force",
+          "look": "a ruby gemstone"
+        },
+        {
+          "id": "silver-gemstone",
+          "name": "Silver Gemstone",
+          "stat": "speed",
+          "look": "a silver gemstone"
+        },
+        {
+          "id": "amethyst-gemstone",
+          "name": "Amethyst Gemstone",
+          "stat": "reserve",
+          "look": "an amethyst gemstone"
+        },
+        {
+          "id": "sapphire-gemstone",
+          "name": "Sapphire Gemstone",
+          "stat": "recovery",
+          "look": "a sapphire gemstone"
+        },
+        {
+          "id": "mana-crystal",
+          "name": "Mana Crystal",
+          "stat": "efficiency",
+          "look": "a mana crystal"
+        },
+        {
+          "id": "ritual-skull",
+          "name": "Ritual Skull",
+          "stat": "potency",
+          "look": "a ritual skull"
+        },
+        {
+          "id": "arcane-prism",
+          "name": "Arcane Prism",
+          "stat": "weaving",
+          "look": "an arcane prism"
+        },
+        {
+          "id": "clairvoyant-shell",
+          "name": "Clairvoyant Shell",
+          "stat": "clarity",
+          "look": "a clairvoyant shell"
+        },
+        {
+          "id": "flawless-royal-diamond",
+          "name": "Flawless Royal Diamond",
+          "stat": "resonance",
+          "look": "a flawless royal diamond"
+        },
+        {
+          "id": "blood-diamond",
+          "name": "Blood Diamond",
+          "stat": "volatility",
+          "look": "a blood diamond"
+        }
+      ]
+    },
+    {
+      "id": "artifact",
+      "name": "Artifact",
+      "group": "artifact",
+      "start": 18,
+      "empty": "no artifact",
+      "types": [
+        {
+          "id": "magnifying-spell-focus",
+          "name": "Magnifying Spell Focus",
+          "stat": "force",
+          "look": "a magnifying spell focus"
+        },
+        {
+          "id": "runic-ward",
+          "name": "Runic Ward",
+          "stat": "defense",
+          "look": "a runic ward"
+        },
+        {
+          "id": "rune-of-lightweight",
+          "name": "Rune of Lightweight",
+          "stat": "speed",
+          "look": "a rune of lightweight"
+        },
+        {
+          "id": "mana-capture-prism",
+          "name": "Mana Capture Prism",
+          "stat": "reserve",
+          "look": "a mana capture prism"
+        },
+        {
+          "id": "mana-distribution-sigil",
+          "name": "Mana Distribution Sigil",
+          "stat": "recovery",
+          "look": "a mana distribution sigil"
+        },
+        {
+          "id": "imbued-scroll",
+          "name": "Imbued Scroll",
+          "stat": "efficiency",
+          "look": "an imbued scroll"
+        },
+        {
+          "id": "censer",
+          "name": "Censer",
+          "stat": "potency",
+          "look": "a censer"
+        },
+        {
+          "id": "engraved-scrollwork",
+          "name": "Engraved Scrollwork",
+          "stat": "weaving",
+          "look": "engraved scrollwork"
+        },
+        {
+          "id": "enchanted-relic",
+          "name": "Enchanted Relic",
+          "stat": "clarity",
+          "look": "an enchanted relic"
+        },
+        {
+          "id": "elemental-catalyst",
+          "name": "Elemental Catalyst",
+          "stat": "resonance",
+          "look": "an elemental catalyst"
+        },
+        {
+          "id": "cursed-doll",
+          "name": "Cursed Doll",
+          "stat": "volatility",
+          "look": "a cursed doll"
+        },
+        {
+          "id": "ancient-codex",
+          "name": "Ancient Codex",
+          "stat": "knowledge",
+          "look": "an ancient codex"
+        }
+      ]
+    }
+  ],
+  "rarities": [
+    {
+      "id": "base",
+      "name": "Base",
+      "color": "#f4f1ea",
+      "look": "plain white",
+      "stats": [
+        0,
+        0
+      ],
+      "stars": [
+        0,
+        0
+      ],
+      "attrs": [
+        0,
+        0
+      ],
+      "boosts": [
+        0,
+        0
+      ],
+      "note": "Easy to change.",
+      "text": "#f4f1ea"
+    },
+    {
+      "id": "common",
+      "name": "Common",
+      "color": "#8a5a3a",
+      "look": "brown",
+      "stats": [
+        1,
+        3
+      ],
+      "stars": [
+        0,
+        3
+      ],
+      "attrs": [
+        0,
+        1
+      ],
+      "boosts": [
+        1,
+        1
+      ],
+      "text": "#c48962"
+    },
+    {
+      "id": "uncommon",
+      "name": "Uncommon",
+      "color": "#3f8f4a",
+      "look": "green",
+      "stats": [
+        2,
+        4
+      ],
+      "stars": [
+        0,
+        3
+      ],
+      "attrs": [
+        0,
+        2
+      ],
+      "boosts": [
+        1,
+        2
+      ],
+      "text": "#6fbf78"
+    },
+    {
+      "id": "rare",
+      "name": "Rare",
+      "color": "#3b6fd4",
+      "look": "blue",
+      "stats": [
+        3,
+        5
+      ],
+      "stars": [
+        0,
+        3
+      ],
+      "attrs": [
+        1,
+        2
+      ],
+      "boosts": [
+        1,
+        3
+      ],
+      "text": "#7aa2ef"
+    },
+    {
+      "id": "epic",
+      "name": "Epic",
+      "color": "#7a3db5",
+      "look": "purple",
+      "stats": [
+        4,
+        6
+      ],
+      "stars": [
+        0,
+        3
+      ],
+      "attrs": [
+        1,
+        3
+      ],
+      "boosts": [
+        2,
+        3
+      ],
+      "text": "#c49aee"
+    },
+    {
+      "id": "legendary",
+      "name": "Legendary",
+      "color": "#e2b340",
+      "look": "shiny gold",
+      "shine": "gold",
+      "stats": [
+        5,
+        7
+      ],
+      "stars": [
+        0,
+        3
+      ],
+      "attrs": [
+        2,
+        3
+      ],
+      "boosts": [
+        2,
+        4
+      ],
+      "text": "#e2b340"
+    },
+    {
+      "id": "ancient",
+      "name": "Ancient",
+      "color": "#f4f4f4",
+      "look": "red and white",
+      "shine": "mythic",
+      "stats": [
+        6,
+        8
+      ],
+      "stars": [
+        0,
+        3
+      ],
+      "attrs": [
+        2,
+        4
+      ],
+      "boosts": [
+        3,
+        5
+      ],
+      "text": "#f4f4f4"
+    },
+    {
+      "id": "mythic",
+      "name": "Mythic",
+      "color": "#d23b3b",
+      "look": "shiny red",
+      "shine": "red",
+      "stats": [
+        7,
+        9
+      ],
+      "stars": [
+        1,
+        3
+      ],
+      "attrs": [
+        3,
+        4
+      ],
+      "boosts": [
+        3,
+        6
+      ],
+      "text": "#e76a6a"
+    },
+    {
+      "id": "archivum",
+      "name": "Archivum",
+      "color": "#c49aee",
+      "look": "purple and gold",
+      "shine": "archivum",
+      "stats": [
+        8,
+        10
+      ],
+      "stars": [
+        1,
+        3
+      ],
+      "attrs": [
+        3,
+        5
+      ],
+      "boosts": [
+        4,
+        6
+      ],
+      "text": "#f0d789"
+    },
+    {
+      "id": "lunar",
+      "name": "Lunar",
+      "color": "#f4f4f4",
+      "look": "glowing violet and red",
+      "shine": "lunar",
+      "shimmer": [
+        "#9d5cff",
+        "#ff4d6a"
+      ],
+      "glow": "#7c3aed",
+      "cycle": 2,
+      "stats": [
+        10,
+        12
+      ],
+      "stars": [
+        2,
+        3
+      ],
+      "attrs": [
+        4,
+        5
+      ],
+      "boosts": [
+        4,
+        7
+      ],
+      "note": "A crescent sits on the frame.",
+      "text": "#ff6b86"
+    },
+    {
+      "id": "unique",
+      "name": "Unique",
+      "color": "#e8d7b0",
+      "look": "a sparkling night sky",
+      "shine": "unique",
+      "stats": null,
+      "stars": null,
+      "note": "Made by the user.",
+      "text": "#f8f7ff"
+    }
+  ],
+  "odds": {
+    "count": [
+      82,
+      15,
+      3
+    ],
+    "own": 5,
+    "other": 1,
+    "star": 20,
+    "stars": {
+      "common": [
+        9850,
+        130,
+        18,
+        2
+      ],
+      "uncommon": [
+        9750,
+        210,
+        35,
+        5
+      ],
+      "rare": [
+        9600,
+        330,
+        60,
+        10
+      ],
+      "epic": [
+        9300,
+        550,
+        120,
+        30
+      ],
+      "legendary": [
+        8800,
+        900,
+        240,
+        60
+      ],
+      "ancient": [
+        8200,
+        1300,
+        400,
+        100
+      ],
+      "mythic": [
+        0,
+        8600,
+        1100,
+        300
+      ],
+      "archivum": [
+        0,
+        7800,
+        1700,
+        500
+      ],
+      "lunar": [
+        0,
+        0,
+        9400,
+        600
+      ]
+    },
+    "drop": {
+      "common": 400,
+      "uncommon": 250,
+      "rare": 160,
+      "epic": 90,
+      "legendary": 50,
+      "ancient": 25,
+      "mythic": 15,
+      "archivum": 7,
+      "lunar": 3
+    }
+  },
+  "rules": [
+    "The number on the card is base points plus bonus. Bonus is violet on the chart. It is equipped gear, alignment, and mastery, with no separate gear cap. Base still stops at 100, and the total stops at 200. Alignment is +15 at the starting 15 Resonance, rising evenly with Resonance to +50 at 100 and about +91 at 200. A master gains +5 on every stat that is not an alignment stat.",
+    "The type's own stat is always included and counts as one roll. It starts at +6. A gem starts at +10. An artifact starts at +18. Every other roll is +2.",
+    "Inside a rarity, 82% of pieces roll the fewest stats, 15% roll one more, and 3% roll the most. Each extra roll is the type's own stat about a third of the time. The rest is split across the other eleven stats.",
+    "Stars are rolled after the stats. Each star adds 20% to that stat, and another star on it multiplies again. A star lands on the type's own stat half the time. A common piece stars about 1 in 67 times, and three stars about 1 in 5000. The chance rises a little each rarity. Mythic and Archivum always have at least one. Lunar always has two, and a third about 1 in 17. Most rolls and three stars together stay a small fraction of even that.",
+    "Gear also picks a few different attributes, then boosts them. Each picked attribute starts with one roll of its value, and every boost adds another to one of them at random. Base Damage boosts count double, and Hexcraft, HP and Mana boosts count one and a half, and a Push boost counts one or two. A common piece picks at most one attribute; a lunar one picks 4 or 5 and shares 4 to 7 boosts. Fewer is more likely. A piece's type leans its picks toward its own stat's attributes: knight's gear toward HP and Damage Reduction, a ruby toward Base Damage and Pierce. Spell Index is rare and can hold only one roll on a piece, and Summoning two.",
+    "A name takes its prefix from the second-highest rolled stat. One rolled stat uses that tier's one-stat word. The suffix comes from the stat with the most stars. The words are in the Names chapter."
+  ],
+  "attrs": {
+    "star": 4,
+    "listed": 3,
+    "other": 0.12,
+    "count": [
+      55,
+      33,
+      12
+    ],
+    "scale": {
+      "spell-index": 0.15
+    },
+    "mode": "split",
+    "caps": {
+      "spell-index": 1,
+      "summoning": 2
+    },
+    "boost": {
+      "base-damage": [
+        2
+      ],
+      "hexcraft": [
+        1.5
+      ],
+      "push": [
+        1,
+        2
+      ],
+      "hp": [
+        1.5
+      ],
+      "mana": [
+        1.5
+      ]
+    },
+    "values": {
+      "base-damage": 200,
+      "pierce": 0.01,
+      "push": 10,
+      "accuracy": 0.01,
+      "projectile-speed": 0.05,
+      "hp": 1500,
+      "damage-reduction": 0.01,
+      "ward": 0.05,
+      "status-resistance": 0.01,
+      "evasion": 0.01,
+      "restoration": 0.02,
+      "move-speed": 5,
+      "air-accel": 0.1,
+      "jump-height": 0.025,
+      "mana": 15000,
+      "mana-regen": 0.03,
+      "cooldown": 0.01,
+      "frugality": 0.01,
+      "regulation": 0.01,
+      "cast-reduction": 0.05,
+      "ritual": 0.05,
+      "spell-size": 0.05,
+      "chaining": 0.1,
+      "summoning": 0.2,
+      "longevity": 0.05,
+      "elemental": 0.05,
+      "volatility-multiplier": 0.1,
+      "sanity": 0.01,
+      "acuity": 0.01,
+      "spell-index": 1,
+      "hexcraft": 200
+    },
+    "roles": {
+      "defense": {
+        "star": [
+          "hp",
+          "damage-reduction"
+        ],
+        "listed": [
+          "ward",
+          "status-resistance"
+        ]
+      },
+      "force": {
+        "star": [
+          "base-damage",
+          "pierce"
+        ],
+        "listed": [
+          "push",
+          "accuracy",
+          "projectile-speed"
+        ]
+      },
+      "speed": {
+        "star": [
+          "evasion",
+          "move-speed"
+        ],
+        "listed": [
+          "air-accel",
+          "jump-height",
+          "cast-reduction"
+        ]
+      },
+      "reserve": {
+        "star": [
+          "mana"
+        ],
+        "listed": [
+          "mana-regen",
+          "regulation",
+          "ward"
+        ]
+      },
+      "recovery": {
+        "star": [
+          "mana-regen"
+        ],
+        "listed": [
+          "cooldown",
+          "restoration",
+          "sanity",
+          "status-resistance"
+        ]
+      },
+      "efficiency": {
+        "star": [
+          "frugality",
+          "cast-reduction"
+        ],
+        "listed": [
+          "cooldown",
+          "regulation",
+          "longevity"
+        ]
+      },
+      "potency": {
+        "star": [
+          "ritual",
+          "longevity",
+          "hexcraft"
+        ],
+        "listed": [
+          "spell-size",
+          "chaining",
+          "summoning"
+        ]
+      },
+      "weaving": {
+        "star": [
+          "spell-size",
+          "chaining"
+        ],
+        "listed": [
+          "summoning",
+          "longevity",
+          "cooldown"
+        ]
+      },
+      "clarity": {
+        "star": [
+          "sanity",
+          "status-resistance"
+        ],
+        "listed": [
+          "accuracy",
+          "acuity",
+          "regulation"
+        ]
+      },
+      "resonance": {
+        "star": [
+          "elemental"
+        ],
+        "listed": [
+          "base-damage",
+          "hp",
+          "mana",
+          "ritual"
+        ]
+      },
+      "volatility": {
+        "star": [
+          "volatility-multiplier",
+          "base-damage"
+        ],
+        "listed": [
+          "pierce",
+          "push",
+          "spell-size"
+        ]
+      },
+      "knowledge": {
+        "star": [
+          "acuity",
+          "spell-index"
+        ],
+        "listed": [
+          "cooldown",
+          "frugality",
+          "cast-reduction",
+          "summoning"
+        ]
+      }
+    }
+  }
+}

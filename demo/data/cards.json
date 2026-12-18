@@ -1,0 +1,594 @@
+[
+ {
+  "id": "13f58da98ce0",
+  "name": "Juno",
+  "school": "Fire",
+  "saved": true,
+  "base": {
+   "defense": 10,
+   "force": 50,
+   "speed": 0,
+   "reserve": 15,
+   "recovery": 15,
+   "efficiency": 0,
+   "potency": 40,
+   "weaving": 0,
+   "clarity": 0,
+   "resonance": 85,
+   "volatility": 0,
+   "knowledge": 0
+  },
+  "bag": [],
+  "worn": {},
+  "portrait": "smugg.jpg"
+ },
+ {
+  "id": "3608a51caeab",
+  "name": "Asuka",
+  "school": "Arcane",
+  "saved": true,
+  "base": {
+   "defense": 20,
+   "force": 45,
+   "speed": 20,
+   "reserve": 10,
+   "recovery": 10,
+   "efficiency": 0,
+   "potency": 10,
+   "weaving": 0,
+   "clarity": 0,
+   "resonance": 100,
+   "volatility": 0,
+   "knowledge": 0
+  },
+  "bag": [
+   {
+    "slot": "body",
+    "type": "maid-uniform",
+    "rarity": "unique",
+    "name": "Hakurouken 白楼剣",
+    "rolls": {
+     "clarity": 5,
+     "resonance": 1,
+     "potency": 1,
+     "force": 1,
+     "volatility": 1,
+     "efficiency": 11,
+     "recovery": 11
+    },
+    "stars": {
+     "efficiency": 3,
+     "recovery": 3
+    },
+    "attrs": {
+     "mana-regen": 3,
+     "regulation": 2,
+     "accuracy": 2,
+     "status-resistance": 1
+    },
+    "boosts": {
+     "mana-regen": 2,
+     "regulation": 1,
+     "accuracy": 1
+    }
+   },
+   {
+    "slot": "feet",
+    "type": "knights-sabatons",
+    "rarity": "lunar",
+    "name": null,
+    "rolls": {
+     "defense": 5,
+     "clarity": 1,
+     "resonance": 1,
+     "knowledge": 1,
+     "efficiency": 1
+    },
+    "stars": {
+     "resonance": 1,
+     "defense": 2
+    },
+    "attrs": {
+     "damage-reduction": 2,
+     "ward": 4,
+     "hp": 2.5,
+     "mana": 2.5
+    },
+    "boosts": {
+     "ward": 3,
+     "mana": 1,
+     "hp": 1,
+     "damage-reduction": 1
+    }
+   },
+   {
+    "slot": "ring",
+    "type": "golden-band",
+    "rarity": "lunar",
+    "name": null,
+    "rolls": {
+     "clarity": 4,
+     "efficiency": 2,
+     "defense": 1,
+     "potency": 1,
+     "force": 1,
+     "reserve": 1
+    },
+    "stars": {
+     "force": 1,
+     "reserve": 2
+    },
+    "attrs": {
+     "sanity": 2,
+     "accuracy": 1,
+     "status-resistance": 2,
+     "regulation": 3
+    },
+    "boosts": {
+     "sanity": 1,
+     "regulation": 2,
+     "status-resistance": 1
+    }
+   },
+   {
+    "slot": "artifact",
+    "type": "elemental-catalyst",
+    "rarity": "archivum",
+    "name": null,
+    "rolls": {
+     "resonance": 3,
+     "clarity": 1,
+     "recovery": 2,
+     "potency": 1
+    },
+    "stars": {
+     "potency": 1
+    },
+    "attrs": {
+     "ritual": 1,
+     "base-damage": 1,
+     "hp": 2.5,
+     "mana": 5.5
+    },
+    "boosts": {
+     "hp": 1,
+     "mana": 3
+    }
+   },
+   {
+    "slot": "hands",
+    "type": "bracers",
+    "rarity": "mythic",
+    "name": null,
+    "rolls": {
+     "weaving": 2,
+     "speed": 1,
+     "resonance": 1,
+     "force": 1,
+     "potency": 1
+    },
+    "stars": {
+     "force": 1
+    },
+    "attrs": {
+     "projectile-speed": 4,
+     "push": 1,
+     "accuracy": 1
+    },
+    "boosts": {
+     "projectile-speed": 3
+    }
+   },
+   {
+    "slot": "necklace",
+    "type": "mana-crystal-necklace",
+    "rarity": "ancient",
+    "name": null,
+    "rolls": {
+     "potency": 1,
+     "efficiency": 2,
+     "clarity": 1,
+     "defense": 1
+    },
+    "stars": {},
+    "attrs": {
+     "regulation": 2,
+     "frugality": 2,
+     "hexcraft": 2.5
+    },
+    "boosts": {
+     "hexcraft": 1,
+     "regulation": 1,
+     "frugality": 1
+    }
+   },
+   {
+    "slot": "weapon",
+    "type": "elemental-orb",
+    "rarity": "legendary",
+    "name": null,
+    "rolls": {
+     "reserve": 1,
+     "resonance": 1,
+     "knowledge": 1,
+     "weaving": 1
+    },
+    "stars": {
+     "weaving": 1
+    },
+    "attrs": {
+     "base-damage": 7,
+     "elemental": 2
+    },
+    "boosts": {
+     "elemental": 1,
+     "base-damage": 3
+    }
+   },
+   {
+    "slot": "gem",
+    "type": "arcane-prism",
+    "rarity": "epic",
+    "name": null,
+    "rolls": {
+     "knowledge": 1,
+     "weaving": 3,
+     "speed": 1
+    },
+    "stars": {},
+    "attrs": {
+     "chaining": 2,
+     "cooldown": 2
+    },
+    "boosts": {
+     "cooldown": 1,
+     "chaining": 1
+    }
+   },
+   {
+    "slot": "head",
+    "type": "hood",
+    "rarity": "rare",
+    "name": null,
+    "rolls": {
+     "efficiency": 1,
+     "reserve": 1,
+     "resonance": 1
+    },
+    "stars": {
+     "efficiency": 1
+    },
+    "attrs": {
+     "regulation": 2
+    },
+    "boosts": {
+     "regulation": 1
+    }
+   },
+   {
+    "slot": "body",
+    "type": "witch-dress",
+    "rarity": "epic",
+    "name": null,
+    "rolls": {
+     "defense": 1,
+     "speed": 1,
+     "clarity": 1
+    },
+    "stars": {},
+    "attrs": {
+     "spell-size": 4
+    },
+    "boosts": {
+     "spell-size": 3
+    }
+   },
+   {
+    "slot": "necklace",
+    "type": "cursed-blood-amulet",
+    "rarity": "uncommon",
+    "name": null,
+    "rolls": {
+     "volatility": 1
+    },
+    "stars": {},
+    "attrs": {
+     "pierce": 2
+    },
+    "boosts": {
+     "pierce": 1
+    }
+   },
+   {
+    "slot": "bracelet",
+    "type": "spiked-bracelet",
+    "rarity": "legendary",
+    "name": null,
+    "rolls": {
+     "force": 2,
+     "reserve": 1,
+     "weaving": 1
+    },
+    "stars": {},
+    "attrs": {
+     "push": 2,
+     "projectile-speed": 3
+    },
+    "boosts": {
+     "projectile-speed": 2,
+     "push": 1
+    }
+   }
+  ],
+  "worn": {
+   "body": 0,
+   "feet": 1,
+   "ring": 2,
+   "artifact": 3,
+   "hands": 4,
+   "necklace": 5,
+   "weapon": 6,
+   "gem": 7,
+   "head": 8,
+   "bracelet": 11
+  },
+  "portrait": "asuka.png"
+ },
+ {
+  "id": "4e7f15ffa99d",
+  "name": "Konpaku",
+  "school": "Arcane",
+  "saved": true,
+  "base": {
+   "defense": 10,
+   "force": 30,
+   "speed": 50,
+   "reserve": 0,
+   "recovery": 0,
+   "efficiency": 75,
+   "potency": 0,
+   "weaving": 0,
+   "clarity": 0,
+   "resonance": 50,
+   "volatility": 0,
+   "knowledge": 0
+  },
+  "bag": [
+   {
+    "slot": "feet",
+    "type": "leather-shoes",
+    "rarity": "archivum",
+    "name": null,
+    "rolls": {
+     "speed": 4,
+     "efficiency": 1,
+     "potency": 1,
+     "resonance": 1
+    },
+    "stars": {
+     "speed": 1
+    },
+    "attrs": {
+     "evasion": 2,
+     "air-accel": 3,
+     "longevity": 2
+    },
+    "boosts": {
+     "evasion": 1,
+     "longevity": 1,
+     "air-accel": 2
+    }
+   },
+   {
+    "slot": "bracelet",
+    "type": "witchs-armband",
+    "rarity": "archivum",
+    "name": null,
+    "rolls": {
+     "clarity": 2,
+     "resonance": 1,
+     "efficiency": 1,
+     "defense": 1,
+     "volatility": 2
+    },
+    "stars": {
+     "potency": 1
+    },
+    "attrs": {
+     "ritual": 1,
+     "jump-height": 4,
+     "summoning": 2
+    },
+    "boosts": {
+     "jump-height": 3,
+     "summoning": 1
+    }
+   },
+   {
+    "slot": "head",
+    "type": "circlet",
+    "rarity": "mythic",
+    "name": null,
+    "rolls": {
+     "weaving": 2,
+     "reserve": 1,
+     "resonance": 1,
+     "force": 2
+    },
+    "stars": {
+     "reserve": 1
+    },
+    "attrs": {
+     "longevity": 1,
+     "spell-size": 6,
+     "spell-index": 1
+    },
+    "boosts": {
+     "spell-size": 5
+    }
+   },
+   {
+    "slot": "weapon",
+    "type": "enchanted-sword",
+    "rarity": "mythic",
+    "name": null,
+    "rolls": {
+     "force": 3,
+     "potency": 2,
+     "clarity": 1
+    },
+    "stars": {
+     "force": 1
+    },
+    "attrs": {
+     "jump-height": 3,
+     "accuracy": 4,
+     "base-damage": 3,
+     "projectile-speed": 1
+    },
+    "boosts": {
+     "accuracy": 3,
+     "base-damage": 1,
+     "jump-height": 2
+    }
+   },
+   {
+    "slot": "gem",
+    "type": "silver-gemstone",
+    "rarity": "mythic",
+    "name": null,
+    "rolls": {
+     "speed": 2,
+     "defense": 1,
+     "knowledge": 1,
+     "efficiency": 1,
+     "recovery": 1
+    },
+    "stars": {
+     "recovery": 1
+    },
+    "attrs": {
+     "jump-height": 2,
+     "move-speed": 2,
+     "hexcraft": 2.5
+    },
+    "boosts": {
+     "hexcraft": 1,
+     "jump-height": 1,
+     "move-speed": 1
+    }
+   },
+   {
+    "slot": "hands",
+    "type": "witch-gloves",
+    "rarity": "mythic",
+    "name": null,
+    "rolls": {
+     "force": 1,
+     "recovery": 2,
+     "potency": 1,
+     "efficiency": 1,
+     "defense": 1
+    },
+    "stars": {
+     "efficiency": 1
+    },
+    "attrs": {
+     "damage-reduction": 2,
+     "longevity": 3,
+     "summoning": 2
+    },
+    "boosts": {
+     "longevity": 2,
+     "summoning": 1,
+     "damage-reduction": 1
+    }
+   },
+   {
+    "slot": "necklace",
+    "type": "skull-necklace",
+    "rarity": "common",
+    "name": null,
+    "rolls": {
+     "volatility": 1
+    },
+    "stars": {},
+    "attrs": {},
+    "boosts": {}
+   },
+   {
+    "slot": "ring",
+    "type": "sapphire-ring",
+    "rarity": "epic",
+    "name": null,
+    "rolls": {
+     "recovery": 1,
+     "reserve": 1,
+     "weaving": 1
+    },
+    "stars": {},
+    "attrs": {
+     "move-speed": 2,
+     "mana-regen": 2
+    },
+    "boosts": {
+     "mana-regen": 1,
+     "move-speed": 1
+    }
+   },
+   {
+    "slot": "artifact",
+    "type": "mana-distribution-sigil",
+    "rarity": "common",
+    "name": null,
+    "rolls": {},
+    "stars": {},
+    "attrs": {},
+    "boosts": {}
+   },
+   {
+    "slot": "body",
+    "type": "maid-uniform",
+    "rarity": "unique",
+    "name": "Hakurouken 白楼剣",
+    "rolls": {
+     "clarity": 5,
+     "resonance": 1,
+     "potency": 1,
+     "force": 1,
+     "volatility": 1,
+     "efficiency": 11,
+     "recovery": 11
+    },
+    "stars": {
+     "efficiency": 3,
+     "recovery": 3
+    },
+    "attrs": {
+     "mana-regen": 3,
+     "regulation": 2,
+     "accuracy": 2,
+     "status-resistance": 1
+    },
+    "boosts": {
+     "mana-regen": 2,
+     "regulation": 1,
+     "accuracy": 1
+    }
+   }
+  ],
+  "worn": {
+   "feet": 0,
+   "bracelet": 1,
+   "head": 2,
+   "weapon": 3,
+   "gem": 4,
+   "hands": 5,
+   "necklace": 6,
+   "ring": 7,
+   "artifact": 8,
+   "body": 9
+  },
+  "portrait": "konpaku2.jpeg"
+ }
+]

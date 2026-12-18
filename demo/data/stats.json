@@ -1,0 +1,87 @@
+[
+  {
+    "key": "defense",
+    "name": "Defense",
+    "short": "Def",
+    "cat": "Combat",
+    "hint": "Base HP starts at 10,000, then this times 1,000. It also reduces damage and strengthens shields."
+  },
+  {
+    "key": "force",
+    "name": "Force",
+    "short": "Force",
+    "cat": "Combat",
+    "hint": "Physical power and how hard a spell hits. Counters damage reduction and shields."
+  },
+  {
+    "key": "speed",
+    "name": "Speed",
+    "short": "Spd",
+    "cat": "Combat",
+    "hint": "How fast they run, how high they jump, how well they steer in the air, evasion, shorter casting times, and a little cooldown reduction."
+  },
+  {
+    "key": "reserve",
+    "name": "Reserve",
+    "short": "Rsv",
+    "cat": "Resource",
+    "hint": "Base mana starts at 100,000, then this times 10,000. Mana explodes past twice that."
+  },
+  {
+    "key": "recovery",
+    "name": "Recovery",
+    "short": "Rec",
+    "cat": "Resource",
+    "hint": "Every second restores 1,000 plus (1 + this ÷ 25)% of base mana. Also shortens cooldowns."
+  },
+  {
+    "key": "efficiency",
+    "name": "Efficiency",
+    "short": "Eff",
+    "cat": "Resource",
+    "hint": "Lowers spell cost. With Speed, shortens casting time. Counters mana curses."
+  },
+  {
+    "key": "potency",
+    "name": "Potency",
+    "short": "Pot",
+    "cat": "Skill",
+    "hint": "Strength of effects over time, heals, buffs, and curses."
+  },
+  {
+    "key": "weaving",
+    "name": "Weaving",
+    "short": "Weave",
+    "cat": "Skill",
+    "hint": "How big spells are, how many spells and summons can be active, and how long effects last."
+  },
+  {
+    "key": "clarity",
+    "name": "Clarity",
+    "short": "Clar",
+    "cat": "Skill",
+    "hint": "Status resistance, casting under pressure, accuracy against evasion, and faster spells."
+  },
+  {
+    "key": "resonance",
+    "name": "Resonance",
+    "short": "Rsn",
+    "cat": "Archetype",
+    "hint": "Amplifies this school's spells. Every card starts with 15 for free. Raises its two alignment stats evenly: +15 at 15, +50 at 100, about +91 at 200. Every other stat gains +5 at 100 base."
+  },
+  {
+    "key": "volatility",
+    "name": "Volatility",
+    "short": "Vol",
+    "cat": "Archetype",
+    "danger": true,
+    "hint": "Danger. Spells can backfire, but Force and Potency multiply when they land. Weak to control and curses."
+  },
+  {
+    "key": "knowledge",
+    "name": "Knowledge",
+    "short": "Know",
+    "cat": "Archetype",
+    "hint": "Holds more spells, learns faster, and raises stat gain."
+  }
+]
