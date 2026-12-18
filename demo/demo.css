@@ -114,14 +114,23 @@ h1, h2, h3, h4 { margin: 0; font-weight: 400; }
 
 /* A master's card, and unique gear, wear the night sky. */
 .face.night, .nightsky {
+  isolation: isolate; /* lets the drifting star layer sit above the glows but under the content */
   background-color: #160826;
-  background-image: var(--stars),
+  background-image:
     radial-gradient(circle at 24% 18%, rgba(170, 120, 255, 0.85), transparent 52%),
     radial-gradient(circle at 80% 76%, rgba(255, 70, 150, 0.55), transparent 48%),
     radial-gradient(circle at 50% 100%, rgba(255, 206, 120, 0.38), transparent 42%),
     radial-gradient(circle at 70% 28%, rgba(202, 232, 255, 0.42), transparent 26%);
 }
 .face.night { box-shadow: 0 0 16px rgba(170, 120, 255, 0.75); border-color: rgba(248, 247, 255, 0.7); }
+/* The stars drift upward like the game's StarSky (one 120-unit cell every 14 s): a tile-tall layer slides
+   by one tile and repeats. A transform runs on the GPU, so it stays cheap on phones. */
+.face.night::before, .nightsky::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: calc(100% + 140px);
+  background: var(--stars); z-index: -1; pointer-events: none; will-change: transform;
+  animation: night-drift 16.33s linear infinite;
+}
+@keyframes night-drift { to { transform: translateY(-140px); } }
 
 .ribbon { display: flex; align-items: center; gap: 6px; padding: 2px 2px 8px; font-size: 12px; letter-spacing: 1px; }
 .ribbon .title { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -321,7 +330,8 @@ th { font-size: 13px; font-weight: 500; }
   .large .art { height: 300px; }
 }
 /* With "remove animations" on, nothing moves across the screen: the star sky holds still (app.js) and cards don't lift.
-   The rarity shimmer and frame loops stay: they are slow colour cycles inside small elements, as in the game. */
+   The rarity shimmer, frame loops and the night-sky stars inside master cards and unique gear stay: they are
+   slow loops inside small elements, as in the game. */
 @media (prefers-reduced-motion: reduce) {
   .face.mini:hover { transform: none; }
 }
