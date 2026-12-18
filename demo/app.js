@@ -508,7 +508,19 @@
     }
     const still = matchMedia("(prefers-reduced-motion: reduce)");
     let w = 0, h = 0, dpr = 1, scale = 1.6; // stars are drawn a little larger than the game's, for a smaller screen
-    function size() { dpr = Math.min(2, devicePixelRatio || 1); w = innerWidth; h = innerHeight; cv.width = w * dpr; cv.height = h * dpr; }
+    // Size to the tallest the screen gets, so a phone's address bar hiding and showing on scroll doesn't
+    // resize the canvas (resizing clears it). Only a width change or a taller view resizes it.
+    function size() {
+      const nw = innerWidth, nh = Math.max(innerHeight, document.documentElement.clientHeight);
+      if (nw === w && nh <= h) return;
+      const widthChanged = nw !== w;
+      dpr = Math.min(2, devicePixelRatio || 1);
+      h = widthChanged ? nh : Math.max(nh, h); // a rotation starts fresh; otherwise only grow
+      w = nw;
+      cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+      cv.style.height = h + "px";
+      if (still.matches) requestAnimationFrame(draw); // a still sky must be drawn again after a resize
+    }
     const ro = new ResizeObserver(size); ro.observe(document.documentElement); size();
     function draw(now) {
       const drift = still.matches ? 0 : ((now / 1000) / DRIFT) * CH;

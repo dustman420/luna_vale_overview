@@ -320,6 +320,8 @@ th { font-size: 13px; font-weight: 500; }
   .statname { font-size: 15px; }
   .large .art { height: 300px; }
 }
+/* With "remove animations" on, nothing moves across the screen: the star sky holds still (app.js) and cards don't lift.
+   The rarity shimmer and frame loops stay: they are slow colour cycles inside small elements, as in the game. */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .face.mini:hover { transform: none; }
 }
